@@ -1,0 +1,184 @@
+.navbar {
+background-color: lightgrey;
+position: fixed; 
+width: 100%;
+top: 0;
+left: 0; 
+}
+.navbar .container{
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+      padding: 10px 30px; 
+    
+   
+} 
+.menu{
+    display:flex;
+    list-style: none;
+     gap: 30px; 
+    margin: 0;
+    padding:0;
+   
+    
+     
+}
+.menu a {
+    text-decoration: none;
+    /* color: #333; */
+    color:black;
+    font-weight: 500; 
+    font-family:  sans-serif;
+    
+   
+} 
+/* /hero section/ */
+
+  .section-hero{
+    background-image: url(https://refactory.academy/wp-content/uploads/2025/08/0G2A8223.jpg);
+    height: 100vh;  
+    background-size: cover;
+    background-repeat: no-repeat; 
+   
+   
+   
+}  
+ .container-hero{
+    text-align: center;
+    padding-top: 400px; 
+    /* min-height: 600px;       */
+   
+   
+}
+/* collaboration link tague a */
+ .collaborate a {
+  text-decoration: none; 
+   background-color: #35063E ;
+  color: white;
+   padding: 12PX 24px;
+  border-radius: 6px;
+  font-size: 16PX;
+  margin: 10px;
+  cursor: pointer;
+   
+ 
+}
+/* all button learn more of the page*/
+button{
+   background-color: #bad833 ;
+  color: white;
+  padding: 15PX 30px;
+  border-radius: 8px;
+  font-size: 16PX;
+  margin: 10px;
+  cursor: pointer;
+
+}
+button:hover{
+    background: blue;
+}
+ /* /about refactory section/ */
+  .about-section{
+     background-color: #f5f5f5;
+     
+  }   
+
+     .container-about{
+    display: flex;
+    gap:50px;
+    justify-content: center;
+    padding-top: 50px;
+   
+ 
+}
+/* features explore section */
+
+.container-exploration{
+    text-align: center;
+ 
+}
+ .container-exploration h3{
+   color: rgb(14, 87, 87);
+   font-size: 20px;
+   font-family: Arial, Helvetica, sans-serif;
+}
+.container-exploration h2{
+    color: blueviolet;
+    font-family: Arial, Helvetica, sans-serif;
+     font-size: 30px;
+}
+.card{
+    display: flex;
+    padding: 20px;
+    margin: 10px; 
+    gap: 30px;
+    justify-content: center;
+}
+  
+/* section content*/
+
+.container-content{
+    display: flex;  
+    gap: 50px;
+    justify-content: center;
+} 
+.content{
+    text-align: justify;
+    justify-content: center;
+}
+.content h1{
+color: #6B2D8F;
+font-weight: bold;
+}
+
+/* footer*/
+footer{
+      background-color: #2C1A4D;
+}
+
+.container-footer{       /* main div container in footer*/
+    display: flex;
+    justify-content: center;
+    padding-bottom: 50px;
+    gap: 40px;}
+  
+.container-footer h3 {     /* different headlines 3 in footer */
+    color:teal;
+    font-size: 25px;
+    font-family: sans-serif;
+
+}
+.container-footer p{   /*  color white to footer'paragraphs*/ 
+    color: white;
+}
+.menu-footer  {            /* remove point on ul */
+    list-style: none;
+
+}
+/* /tag link a footer/ */
+.menu-footer a{           
+    text-decoration: none;
+    color: white;
+}
+
+
+.social-links{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+   
+    
+}
+/* socials link in first column of footer */
+.social-links li a{
+display: inline-block;
+  width: 40px;
+  height: 40px;
+  background-color:blue;
+  color: white;
+  border-radius: 50%;
+ text-align: center; 
+  line-height: 40px;
+  font-size: 18px;
+  transition: background-color 0.3s, transform 0.3s;
+}
